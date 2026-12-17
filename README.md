@@ -1,29 +1,29 @@
 # Kursach
 
-Небольшой учебный веб-проект на **Spring Boot** (Maven, Java 10, Spring Boot 2.0.5).
+A small educational web project built with **Spring Boot** (Maven, Java 10, Spring Boot 2.0.5).
 
-## О проекте
+## About the project
 
-Простое веб-приложение с лентой сообщений (мини-блог/стена) с регистрацией и авторизацией пользователей.
+A simple web application with a message feed (a mini blog / message board) that supports user registration and authentication.
 
-## Стек
+## Tech stack
 
-- Spring MVC + FreeMarker (шаблоны страниц)
-- Spring Security (аутентификация и роли)
+- Spring MVC + FreeMarker (page templates)
+- Spring Security (authentication and roles)
 - Spring Data JPA + PostgreSQL
-- Flyway (миграции БД)
+- Flyway (database migrations)
 - Maven
 
-## Основной функционал
+## Key features
 
-- Регистрация и вход пользователей (`/registration`, `/login`)
-- Просмотр и добавление сообщений на `/main` (текст + тег)
-- Фильтрация сообщений по тегу
-- Просмотр и редактирование сообщений пользователя (`/user-message/{user}`)
-- Профиль пользователя со сменой пароля (`/user/profile`)
-- Управление пользователями и ролями (доступно администратору, `/user`)
+- User registration and login (`/registration`, `/login`)
+- Viewing and adding messages on `/main` (text + tag)
+- Filtering messages by tag
+- Viewing and editing a user's messages (`/user-message/{user}`)
+- User profile with password change (`/user/profile`)
+- User and role management (admin only, `/user`)
 
-## Структура
+## Structure
 
-- `src/main/java/com/example/kursach/` — Java-код (контроллеры, доменные модели, репозитории, сервисы, конфигурация)
-- `src/main/resources/templates/` — FreeMarker-шаблоны страниц
+- `src/main/java/com/example/kursach/` — Java code (controllers, domain models, repositories, services, configuration)
+- `src/main/resources/templates/` — FreeMarker page templates
